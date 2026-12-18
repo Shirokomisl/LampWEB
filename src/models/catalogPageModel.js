@@ -26,7 +26,7 @@ const AZURE_STYLE_MODELS = [
   { slug: "azure", label: "AZURE", price: 7900 },
   { slug: "azure-linear", label: "AZURE Linear", price: 8900 },
   { slug: "azure-crystal", label: "AZURE Crystal", price: 9900 },
-  { slug: "azure-dune", label: "AZURE Dune", price: 9900 }
+  { slug: "azure-dune", label: "AZURE Dune", price: 8900 }
 ];
 
 const getAzureStyleOptions = (activeSlug) =>
@@ -325,7 +325,7 @@ const CATALOG_PRODUCTS = [
     name: "AZURE DUNE",
     "ru-name": "AZURE Dune",
     typeSlug: "table",
-    price: 9900,
+    price: 8900,
     optionLabel: "Стиль",
     styleOptions: getAzureStyleOptions("azure-dune"),
     image: "/images/AZURE/dune/main-dune.webp",
