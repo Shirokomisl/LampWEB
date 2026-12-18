@@ -1,4 +1,4 @@
-﻿const CATALOG_TYPES = [
+const CATALOG_TYPES = [
   { slug: "all", label: "ВСЕ ИЗДЕЛИЯ" },
   { slug: "hanging", label: "ПОДВЕСНЫЕ" },
   { slug: "wall", label: "НАСТЕННЫЕ" },
@@ -25,7 +25,8 @@ const SIZE_DIMENSIONS = {
 const AZURE_STYLE_MODELS = [
   { slug: "azure", label: "AZURE", price: 7900 },
   { slug: "azure-linear", label: "AZURE Linear", price: 8900 },
-  { slug: "azure-crystal", label: "AZURE Crystal", price: 9900 }
+  { slug: "azure-crystal", label: "AZURE Crystal", price: 9900 },
+  { slug: "azure-dune", label: "AZURE Dune", price: 9900 }
 ];
 
 const getAzureStyleOptions = (activeSlug) =>
@@ -318,6 +319,27 @@ const CATALOG_PRODUCTS = [
     description: "AZURE Crystal — настольный светильник с прозрачным рифлёным плафоном и двунаправленным свечением.",
     paragraph1: "Прозрачный плафон раскрывает фактуру стекла и создаёт выразительную игру света, сохраняя характерные для коллекции бронзовые детали и основание из травертина.",
     paragraph2: "Материалы: прозрачное стекло, натуральный травертин, массив бронзы."
+  },
+  {
+    slug: "azure-dune",
+    name: "AZURE DUNE",
+    "ru-name": "AZURE Dune",
+    typeSlug: "table",
+    price: 9900,
+    optionLabel: "Стиль",
+    styleOptions: getAzureStyleOptions("azure-dune"),
+    image: "/images/AZURE/dune/main-dune.webp",
+    gallery: [
+      { image: "/images/AZURE/dune/main-dune.webp", title: "ВЫКЛ, вид спереди" },
+      { image: "/images/AZURE/dune/dune-gallery1.webp", title: "ВЫКЛ, вид сверху" },
+      { image: "/images/AZURE/dune/dune-gallery2.webp", title: "ВКЛ, основание и нити крупным планом" },
+      { image: "/images/AZURE/dune/dune-gallery3.webp", title: "ВКЛ, вид сверху" },
+      { image: "/images/AZURE/dune/dune-gallery4.webp", title: "ВКЛ, вид спереди" },
+      { image: "/images/AZURE/dune/dune-gallery5.webp", title: "AZURE Dune в интерьере" }
+    ],
+    description: "AZURE Dune — еще одна жемчужина в коллекции AZURE. Аккуратное сегментирование плафона за счет ручной укладки 33-х тонких бежевых нитей придает светильнику дополнительного стиля и грации.",
+    paragraph1: "Сенсорная регулировка яркости позволит установить тот уровень температуры свечения, который максимально близко подходит к вашему настроению.",
+    paragraph2: "Материалы: натуральный травертин, массив бронзы, плафон с ручной укладкой нитей."
   },
   {
     slug: "dea",
